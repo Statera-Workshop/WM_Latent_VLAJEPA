@@ -1,0 +1,17 @@
+{
+ "name": "vla4_vla_jepa",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, below the mean-action error",
+ "metric": "normalised action error (lower is better)",
+ "value": 0.0795,
+ "chance": 0.6674,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.137,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 13:39",
+ "notes": "VLA-JEPA, LIBERO checkpoint, LeRobot port; weights lerobot/VLA-JEPA-LIBERO; 200 frames of 8 LIBERO episodes, open loop; error per dimension [0.09, 0.06, 0.06, 0.11, 0.13, 0.07, 0.04]; camera names match; peak VRAM 5.8 GiB; seed 777"
+}
